@@ -1,0 +1,13 @@
+,,return_%,vol_%,sharpe,max_drawdown_%,worst_month_%
+since 2020-01 vs RPAR,60/40,9.39,12.17,0.55,-21.02,-7.42
+since 2020-01 vs RPAR,Risk parity + vol target,-0.45,14.47,-0.16,-38.7,-26.86
+since 2020-01 vs RPAR,Pod (vol target + stops),2.12,8.3,-0.06,-16.99,-5.62
+since 2020-01 vs RPAR,RPAR,3.62,12.6,0.11,-30.16,-10.98
+since 2010-01 vs ABRZX,60/40,9.87,9.9,0.84,-21.02,-7.42
+since 2010-01 vs ABRZX,Risk parity + vol target,6.72,12.56,0.46,-38.7,-26.86
+since 2010-01 vs ABRZX,Pod (vol target + stops),7.42,8.76,0.68,-16.99,-7.4
+since 2010-01 vs ABRZX,ABRZX,6.09,8.61,0.55,-26.62,-7.74
+since 2025-03 vs ALLW,60/40,13.16,10.55,0.85,-8.15,-3.88
+since 2025-03 vs ALLW,Risk parity + vol target,9.81,11.7,0.52,-9.11,-6.82
+since 2025-03 vs ALLW,Pod (vol target + stops),9.52,8.65,0.63,-7.41,-5.62
+since 2025-03 vs ALLW,ALLW,13.18,12.09,0.75,-8.78,-5.15

@@ -1,0 +1,16 @@
+,,return_%,vol_%,sharpe,max_drawdown_%,worst_month_%
+full 2008-2026,60/40,8.66,11.34,0.66,-30.79,-9.77
+full 2008-2026,Equal weight,6.23,11.15,0.47,-33.49,-14.35
+full 2008-2026,Risk parity,4.59,6.98,0.47,-19.62,-9.78
+full 2008-2026,Risk parity + vol target,5.13,12.95,0.34,-38.7,-26.86
+full 2008-2026,Pod (vol target + stops),7.15,8.63,0.68,-16.99,-7.4
+in-sample 2008-2016,60/40,7.39,11.83,0.64,-30.79,-9.77
+in-sample 2008-2016,Equal weight,4.96,12.62,0.43,-33.49,-14.35
+in-sample 2008-2016,Risk parity,4.63,6.75,0.68,-19.62,-9.78
+in-sample 2008-2016,Risk parity + vol target,6.81,12.4,0.58,-35.85,-17.96
+in-sample 2008-2016,Pod (vol target + stops),9.2,8.8,1.02,-14.51,-7.4
+out-of-sample 2017-2026,60/40,9.81,10.89,0.68,-21.02,-7.42
+out-of-sample 2017-2026,Equal weight,7.37,9.67,0.52,-20.62,-8.47
+out-of-sample 2017-2026,Risk parity,4.55,7.18,0.3,-19.54,-7.37
+out-of-sample 2017-2026,Risk parity + vol target,3.66,13.42,0.14,-38.7,-26.86
+out-of-sample 2017-2026,Pod (vol target + stops),5.36,8.48,0.35,-16.99,-5.62
